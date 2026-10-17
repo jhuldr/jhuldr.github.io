@@ -758,5 +758,7 @@
           });
       })
     ).then(afterIncludesLoaded);
+  } else {
+    afterIncludesLoaded();
   }
 })();

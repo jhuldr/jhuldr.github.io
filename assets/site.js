@@ -737,7 +737,8 @@
       includeEls.map(function (el) {
         var src = el.getAttribute("data-include");
         if (!src) return Promise.resolve();
-        return fetch(src)
+        // These sections can change even when the homepage itself is cached.
+        return fetch(src, { cache: "no-cache" })
           .then(function (response) {
             if (!response.ok) throw new Error("Failed to load " + src);
             return response.text();

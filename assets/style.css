@@ -835,9 +835,30 @@ body.dark-theme .paper-tag {
 }
 
 .openings-callout {
-  text-align: center;
+  margin: 28px 0;
+  padding: 18px clamp(16px, 3vw, 22px);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid #287ab2;
+  border-radius: 6px;
+  background: rgba(66, 144, 205, 0.055);
+  text-align: left;
+}
+
+.openings-callout h2 {
+  margin: 0 0 0.45em;
+}
+
+.openings-callout p {
   margin: 0;
-  line-height: 1.6;
+}
+
+.openings-callout p + p {
+  margin-top: 0.6em;
+}
+
+body.dark-theme .openings-callout {
+  border-left-color: var(--brand-color);
+  background: rgba(98, 168, 225, 0.08);
 }
 
 .post-content p:has(+ .section-body) {
@@ -1901,55 +1922,6 @@ body.dark-theme .paper-tag {
   }
 }
 
-.post .recruitment-banner {
-  margin-top: 28px;
-  padding: 18px 22px;
-  border: 1px solid var(--border-color);
-  border-left: 4px solid #287ab2;
-  border-radius: 6px;
-  background: rgba(66, 144, 205, 0.055);
-  text-align: left;
-  font-size: 0.92rem;
-}
-
-.recruitment-banner h2 {
-  margin-top: 0;
-}
-
-.recruitment-banner > strong {
-  display: block;
-  font-size: 1rem;
-  color: #17679c;
-}
-
-.recruitment-banner p {
-  margin: 6px 0;
-}
-
-.recruitment-banner > a {
-  display: inline-block;
-  margin-top: 4px;
-  font-weight: 600;
-}
-
-.recruitment-banner p > strong:first-child {
-  color: #17679c;
-}
-
-.post-content .recruitment-banner .section-body {
-  margin-left: 0;
-  margin-bottom: 0;
-}
-
-body.dark-theme .recruitment-banner > strong,
-body.dark-theme .recruitment-banner p > strong:first-child {
-  color: #8ac7f0;
-}
-
-body.dark-theme .recruitment-banner {
-  background: rgba(98, 168, 225, 0.08);
-}
-
 body.dark-theme {
   --brand-color: #8ac7f0;
   --brand-color-light: #acd9f7;
@@ -1962,31 +1934,6 @@ body.dark-theme .topics-spectrum__title {
 .intro-gallery__slide {
   position: relative;
   overflow: hidden;
-}
-
-.post .recruitment-banner.recruitment-banner--home {
-  margin-top: 4px;
-  margin-bottom: 4px;
-  padding: 14px 18px;
-  font-size: clamp(0.8rem, 2vw, 1.2rem);
-}
-
-.recruitment-banner--home > strong {
-  display: inline;
-  margin-right: 0.25em;
-  font-size: inherit;
-}
-
-.recruitment-banner--home > a {
-  display: inline;
-  margin-top: 0;
-  margin-left: 0.15em;
-}
-
-@media (max-width: 520px) {
-  .post .recruitment-banner {
-    padding: 16px;
-  }
 }
 
 /* Group photos beside the faculty profile */
